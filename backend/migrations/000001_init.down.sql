@@ -1,0 +1,9 @@
+DROP TABLE IF EXISTS download_logs;
+DROP TABLE IF EXISTS pdf_jobs;
+DROP TABLE IF EXISTS compression_jobs;
+DROP TABLE IF EXISTS conversion_jobs;
+DROP TABLE IF EXISTS job_files;
+DROP TABLE IF EXISTS processing_jobs;
+DROP TABLE IF EXISTS files;
+DROP TABLE IF EXISTS user_settings;
+DROP TABLE IF EXISTS users;
